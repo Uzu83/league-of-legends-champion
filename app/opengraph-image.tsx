@@ -19,31 +19,25 @@ export default async function OpengraphImage() {
         flexDirection: "column",
         width: "100%",
         height: "100%",
-        background: "linear-gradient(135deg, #0a0e1a 0%, #1b2540 60%, #2a1d40 100%)",
-        color: "#f0e6d2",
+        background: "#ffffff",
+        color: "#1a1a1a",
         padding: "72px",
         justifyContent: "space-between",
-        fontFamily: "serif",
+        fontFamily: "ui-sans-serif, system-ui, sans-serif",
       }}
     >
       <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
         <div
           style={{
             display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            width: 88,
-            height: 88,
-            borderRadius: 16,
-            border: "4px solid #c89b3c",
-            color: "#c89b3c",
-            fontSize: 44,
+            fontSize: 28,
             fontWeight: 700,
+            color: "#1a1a1a",
           }}
         >
-          LL
+          {t.siteName}
         </div>
-        <div style={{ display: "flex", fontSize: 28, color: "#a09b8c" }}>{t.unofficial}</div>
+        <div style={{ display: "flex", fontSize: 28, color: "#595959" }}>{t.unofficial}</div>
       </div>
       <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
         <div
@@ -51,7 +45,7 @@ export default async function OpengraphImage() {
             display: "flex",
             fontSize: 68,
             fontWeight: 700,
-            color: "#c89b3c",
+            color: "#1a1a1a",
             lineHeight: 1.1,
           }}
         >
@@ -61,7 +55,7 @@ export default async function OpengraphImage() {
           style={{
             display: "flex",
             fontSize: 32,
-            color: "#f0e6d2",
+            color: "#595959",
             lineHeight: 1.35,
             maxWidth: 980,
           }}
@@ -69,8 +63,8 @@ export default async function OpengraphImage() {
           {t.metadata.ogDescription}
         </div>
       </div>
-      <div style={{ display: "flex", fontSize: 24, color: "#5cd0ff" }}>
-        🌍 + ⚔️ · 172 champions · ja / en / ko / zh / es / fr / de / pt / ru
+      <div style={{ display: "flex", fontSize: 24, color: "#595959" }}>
+        172 champions · ja / en / ko / zh / es / fr / de / pt / ru
       </div>
     </div>,
     size,

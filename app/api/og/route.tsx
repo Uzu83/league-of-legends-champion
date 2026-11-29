@@ -37,10 +37,10 @@ export async function GET(request: Request): Promise<Response> {
           display: "flex",
           width: "100%",
           height: "100%",
-          background: "linear-gradient(135deg, #0a0e1a 0%, #1b2540 100%)",
-          color: "#f0e6d2",
+          background: "#ffffff",
+          color: "#1a1a1a",
           padding: "60px",
-          fontFamily: "sans-serif",
+          fontFamily: "ui-sans-serif, system-ui, sans-serif",
         }}
       >
         <div
@@ -51,7 +51,7 @@ export async function GET(request: Request): Promise<Response> {
             justifyContent: "center",
           }}
         >
-          <div style={{ display: "flex", fontSize: 24, color: "#a09b8c", marginBottom: 12 }}>
+          <div style={{ display: "flex", fontSize: 24, color: "#595959", marginBottom: 12 }}>
             {t.metadata.title}
           </div>
           <div
@@ -59,32 +59,18 @@ export async function GET(request: Request): Promise<Response> {
               display: "flex",
               fontSize: 60,
               fontWeight: 700,
-              color: "#c89b3c",
+              color: "#1a1a1a",
               lineHeight: 1.1,
               marginBottom: 16,
             }}
           >
             {typeCaption}
           </div>
-          <div style={{ display: "flex", fontSize: 28, color: "#5cd0ff", marginBottom: 24 }}>
+          <div style={{ display: "flex", fontSize: 28, color: "#595959", marginBottom: 24 }}>
             {championTitle(locale, c)} / {regionLabel(locale, c.region)}
           </div>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
-            {c.archetypes.map((a) => (
-              <div
-                key={a}
-                style={{
-                  display: "flex",
-                  fontSize: 22,
-                  color: "#0a0e1a",
-                  background: "#c89b3c",
-                  borderRadius: 999,
-                  padding: "4px 16px",
-                }}
-              >
-                {archetypeLabel(locale, a)}
-              </div>
-            ))}
+          <div style={{ display: "flex", fontSize: 22, color: "#595959" }}>
+            {c.archetypes.map((a) => archetypeLabel(locale, a)).join(" · ")}
           </div>
         </div>
         <div
@@ -92,9 +78,8 @@ export async function GET(request: Request): Promise<Response> {
             display: "flex",
             width: 360,
             height: 360,
-            borderRadius: 360,
             overflow: "hidden",
-            border: "6px solid #c89b3c",
+            border: "1px solid #d4d4d4",
             alignSelf: "center",
           }}
         >
@@ -143,10 +128,10 @@ export async function GET(request: Request): Promise<Response> {
         display: "flex",
         width: "100%",
         height: "100%",
-        background: "linear-gradient(135deg, #0a0e1a 0%, #1b2540 100%)",
-        color: "#f0e6d2",
+        background: "#ffffff",
+        color: "#1a1a1a",
         padding: "60px",
-        fontFamily: "sans-serif",
+        fontFamily: "ui-sans-serif, system-ui, sans-serif",
       }}
     >
       <div
@@ -157,10 +142,10 @@ export async function GET(request: Request): Promise<Response> {
           justifyContent: "center",
         }}
       >
-        <div style={{ display: "flex", fontSize: 24, color: "#a09b8c", marginBottom: 8 }}>
+        <div style={{ display: "flex", fontSize: 24, color: "#595959", marginBottom: 8 }}>
           {t.metadata.title} / {typeLabel}
         </div>
-        <div style={{ display: "flex", fontSize: 28, color: "#f0e6d2", marginBottom: 4 }}>
+        <div style={{ display: "flex", fontSize: 28, color: "#1a1a1a", marginBottom: 4 }}>
           {youAreCaption}
         </div>
         <div
@@ -168,7 +153,7 @@ export async function GET(request: Request): Promise<Response> {
             display: "flex",
             fontSize: 64,
             fontWeight: 700,
-            color: "#c89b3c",
+            color: "#1a1a1a",
             lineHeight: 1.1,
             marginBottom: 4,
           }}
@@ -179,7 +164,7 @@ export async function GET(request: Request): Promise<Response> {
           style={{
             display: "flex",
             fontSize: 28,
-            color: "#a09b8c",
+            color: "#595959",
             marginTop: 28,
             marginBottom: 4,
           }}
@@ -191,13 +176,13 @@ export async function GET(request: Request): Promise<Response> {
             display: "flex",
             fontSize: 56,
             fontWeight: 700,
-            color: "#f0e6d2",
+            color: "#1a1a1a",
             lineHeight: 1.1,
           }}
         >
           {championName(locale, top.champion)}
         </div>
-        <div style={{ display: "flex", fontSize: 24, color: "#5cd0ff", marginTop: 8 }}>
+        <div style={{ display: "flex", fontSize: 24, color: "#595959", marginTop: 8 }}>
           {championTitle(locale, top.champion)} / {regionLabel(locale, top.champion.region)}
         </div>
       </div>
@@ -206,9 +191,8 @@ export async function GET(request: Request): Promise<Response> {
           display: "flex",
           width: 360,
           height: 360,
-          borderRadius: 360,
           overflow: "hidden",
-          border: "6px solid #c89b3c",
+          border: "1px solid #d4d4d4",
           alignSelf: "center",
         }}
       >
