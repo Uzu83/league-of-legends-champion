@@ -3,7 +3,6 @@ import { ImageResponse } from "next/og";
 export const size = { width: 64, height: 64 };
 export const contentType = "image/png";
 
-// Minimal SVG-rendered favicon: a gold rune-ish glyph on the LoL navy background.
 export default function Icon() {
   return new ImageResponse(
     <div
@@ -11,15 +10,13 @@ export default function Icon() {
         display: "flex",
         width: "100%",
         height: "100%",
-        background: "#0a0e1a",
-        color: "#c89b3c",
+        background: "#ffffff",
+        color: "#1a1a1a",
         alignItems: "center",
         justifyContent: "center",
-        fontSize: 36,
+        fontSize: 28,
         fontWeight: 700,
-        fontFamily: "serif",
-        border: "2px solid #c89b3c",
-        borderRadius: 8,
+        fontFamily: "ui-sans-serif, system-ui, sans-serif",
       }}
     >
       LL

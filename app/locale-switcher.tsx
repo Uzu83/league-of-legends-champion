@@ -13,13 +13,12 @@ export default function LocaleSwitcher({ current }: { current: Locale }) {
     window.location.reload();
   };
   return (
-    <label className="flex items-center gap-1 text-xs text-(--color-text-muted)">
+    <label className="flex items-center gap-1 text-xs text-(--muted)">
       <span className="sr-only">Language</span>
-      <span aria-hidden>🌐</span>
       <select
         value={current}
         onChange={(e) => setLocale(e.target.value)}
-        className="rounded-md border border-white/15 bg-black/20 px-1.5 py-1 text-xs text-(--color-text) focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-(--color-accent)"
+        className="border border-(--rule) bg-(--paper) px-1.5 py-1 text-xs text-(--ink)"
       >
         {LOCALES.map((loc) => (
           <option key={loc} value={loc}>

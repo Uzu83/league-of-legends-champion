@@ -10,13 +10,13 @@ export default function AppleIcon() {
         display: "flex",
         width: "100%",
         height: "100%",
-        background: "#0a0e1a",
-        color: "#c89b3c",
+        background: "#ffffff",
+        color: "#1a1a1a",
         alignItems: "center",
         justifyContent: "center",
-        fontSize: 96,
+        fontSize: 84,
         fontWeight: 700,
-        fontFamily: "serif",
+        fontFamily: "ui-sans-serif, system-ui, sans-serif",
       }}
     >
       LL

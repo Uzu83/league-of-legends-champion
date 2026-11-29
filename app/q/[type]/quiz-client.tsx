@@ -117,8 +117,8 @@ export default function QuizClient({ type, locale }: { type: DiagnosisType; loca
     <div className="space-y-6">
       <Track event="quiz_start" data={{ type }} />
       <header className="space-y-2">
-        <h1 className="text-xl font-semibold text-(--color-accent)">{title}</h1>
-        <p className="text-sm text-(--color-text-muted)">{lead}</p>
+        <h1 className="text-xl font-semibold">{title}</h1>
+        <p className="text-sm text-(--muted)">{lead}</p>
       </header>
 
       <div
@@ -127,18 +127,15 @@ export default function QuizClient({ type, locale }: { type: DiagnosisType; loca
         aria-valuemax={questions.length}
         aria-valuenow={index + 1}
         aria-label={progressText}
-        className="h-1 overflow-hidden rounded-full bg-white/10"
+        className="site-progress"
       >
-        <div
-          className="h-full bg-(--color-accent) transition-all"
-          style={{ width: `${progress}%` }}
-        />
+        <div className="site-progress-bar" style={{ width: `${progress}%` }} />
       </div>
-      <div className="text-right text-xs text-(--color-text-muted)">{progressText}</div>
-      <p className="text-xs text-(--color-text-muted)">{t.quiz.keyboardHint}</p>
+      <div className="text-right text-xs text-(--muted)">{progressText}</div>
+      <p className="text-xs text-(--muted)">{t.quiz.keyboardHint}</p>
 
-      <article aria-live="polite" className="rounded-xl bg-(--color-card) p-5 md:p-6">
-        <p className="text-base leading-relaxed md:text-lg">{currentQ.text[locale]}</p>
+      <article aria-live="polite">
+        <p className="text-xl leading-relaxed md:text-2xl">{currentQ.text[locale]}</p>
       </article>
 
       <div className="grid gap-2" role="radiogroup" aria-label={currentQ.text[locale]}>
@@ -157,11 +154,7 @@ export default function QuizClient({ type, locale }: { type: DiagnosisType; loca
               aria-checked={active}
               tabIndex={i === tabbableIndex ? 0 : -1}
               onClick={() => handleSelect(value)}
-              className={`rounded-lg border px-4 py-3 text-left text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-(--color-accent) ${
-                active
-                  ? "border-(--color-accent) bg-(--color-accent)/10 text-(--color-accent)"
-                  : "border-white/10 bg-white/5 hover:border-white/30"
-              }`}
+              className={`site-choice ${active ? "is-selected" : ""}`}
             >
               {label}
             </button>
@@ -174,7 +167,7 @@ export default function QuizClient({ type, locale }: { type: DiagnosisType; loca
           type="button"
           onClick={() => setIndex(Math.max(0, index - 1))}
           disabled={index === 0}
-          className="rounded-lg border border-white/10 px-3 py-2 text-xs disabled:opacity-30"
+          className="site-text-link text-sm disabled:opacity-30 disabled:no-underline"
         >
           {t.quiz.prev}
         </button>
@@ -186,7 +179,7 @@ export default function QuizClient({ type, locale }: { type: DiagnosisType; loca
               setIndex(Math.min(questions.length - 1, index + 1));
             }}
             disabled={current == null}
-            className="rounded-lg border border-white/20 px-3 py-2 text-xs disabled:cursor-not-allowed disabled:opacity-30"
+            className="site-btn-secondary text-sm"
           >
             {t.quiz.next}
           </button>
@@ -195,7 +188,7 @@ export default function QuizClient({ type, locale }: { type: DiagnosisType; loca
             type="button"
             onClick={handleSubmit}
             disabled={!isComplete}
-            className="rounded-lg bg-(--color-accent) px-4 py-2 text-sm font-semibold text-black disabled:cursor-not-allowed disabled:opacity-30"
+            className="site-btn text-sm"
           >
             {t.quiz.submit}
           </button>
@@ -203,7 +196,7 @@ export default function QuizClient({ type, locale }: { type: DiagnosisType; loca
       </div>
 
       {!isComplete && index === questions.length - 1 && (
-        <p className="text-center text-xs text-(--color-text-muted)">{t.quiz.missing}</p>
+        <p className="text-center text-xs text-(--muted)">{t.quiz.missing}</p>
       )}
     </div>
   );
