@@ -7,8 +7,8 @@ export default function manifest(): MetadataRoute.Manifest {
     description: "Find the League of Legends champion that matches your personality and playstyle.",
     start_url: "/",
     display: "standalone",
-    background_color: "#0a0e1a",
-    theme_color: "#0a0e1a",
+    background_color: "#ffffff",
+    theme_color: "#ffffff",
     icons: [{ src: "/icon", sizes: "any", type: "image/png" }],
   };
 }

@@ -48,7 +48,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export const viewport: Viewport = {
-  themeColor: "#0a0e1a",
+  themeColor: "#ffffff",
   width: "device-width",
   initialScale: 1,
 };
@@ -83,26 +83,19 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         />
         <a
           href="#main"
-          className="sr-only z-50 rounded-md bg-(--color-accent) px-3 py-2 text-sm font-semibold text-black focus:not-sr-only focus:absolute focus:left-3 focus:top-3"
+          className="sr-only z-50 site-btn text-sm focus:not-sr-only focus:absolute focus:left-3 focus:top-3"
         >
           {t.a11y.skipToContent}
         </a>
-        <header className="border-b border-white/10 bg-black/20 backdrop-blur">
-          <div className="mx-auto flex max-w-3xl items-center justify-between gap-3 px-4 py-3">
-            <Link
-              href="/"
-              className="flex items-center gap-2 font-[var(--font-display)] text-base font-semibold tracking-wide text-(--color-accent) md:text-lg"
-            >
-              <span className="truncate">{t.siteName}</span>
-              <span className="rounded-sm border border-white/20 px-1.5 py-0.5 text-[10px] font-normal text-(--color-text-muted)">
-                {t.unofficial}
-              </span>
+        <header className="site-header">
+          <div className="site-header-inner mx-auto max-w-3xl px-4 py-3">
+            <Link href="/" className="site-brand min-w-0 text-sm md:text-base">
+              {t.siteName}
+              <span className="ml-2 font-normal text-(--muted)">{t.unofficial}</span>
             </Link>
-            <div className="flex items-center gap-2">
+            <div className="site-header-tools">
               <LocaleSwitcher current={locale} />
-              <span className="hidden text-xs text-(--color-text-muted) md:inline">
-                {t.version}
-              </span>
+              <span className="hidden text-xs text-(--muted) md:inline">{t.version}</span>
             </div>
           </div>
         </header>
@@ -113,20 +106,20 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         >
           {children}
         </main>
-        <footer className="border-t border-white/10 py-6 text-xs text-(--color-text-muted)">
+        <footer className="border-t border-(--rule) py-6 text-xs text-(--muted)">
           <div className="mx-auto max-w-3xl space-y-2 px-4 text-center leading-relaxed">
             <p>
-              <strong className="text-(--color-text)">{t.siteName}</strong>
+              <strong className="text-(--ink)">{t.siteName}</strong>
               {t.legal.disclaimerSuffix}
             </p>
             <p>{t.legal.trademark}</p>
-            <p className="text-[10px] opacity-60">
+            <p className="text-[10px]">
               {t.legal.ddragonPrefix}
               <a
                 href="https://developer.riotgames.com/docs/lol#data-dragon"
                 target="_blank"
                 rel="noreferrer noopener"
-                className="hover:underline"
+                className="site-inline-link"
               >
                 Data Dragon
               </a>
@@ -139,7 +132,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
                 }
                 target="_blank"
                 rel="noreferrer noopener"
-                className="hover:underline"
+                className="site-inline-link"
               >
                 Legal Jibber Jabber
               </a>

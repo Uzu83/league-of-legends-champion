@@ -18,20 +18,13 @@ export default function ErrorPage({
   const t = dict(clientLocale()).errorPage;
   return (
     <div className="flex min-h-[50vh] flex-col items-center justify-center gap-4 text-center">
-      <h1 className="text-2xl font-bold text-(--color-accent)">{t.heading}</h1>
-      <p className="max-w-md text-sm text-(--color-text-muted)">{t.body}</p>
+      <h1 className="text-2xl font-bold">{t.heading}</h1>
+      <p className="max-w-md text-sm text-(--muted)">{t.body}</p>
       <div className="flex flex-wrap justify-center gap-2 text-xs">
-        <button
-          type="button"
-          onClick={() => reset()}
-          className="rounded-full border border-(--color-accent)/40 px-3 py-1 hover:border-(--color-accent)"
-        >
+        <button type="button" onClick={() => reset()} className="site-btn text-sm">
           {t.retry}
         </button>
-        <Link
-          href="/"
-          className="rounded-full border border-white/15 px-3 py-1 hover:border-white/40"
-        >
+        <Link href="/" className="site-text-link text-sm">
           {t.home}
         </Link>
       </div>

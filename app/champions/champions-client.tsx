@@ -55,18 +55,16 @@ export default function ChampionsIndexClient({
     <div className="space-y-6">
       <header className="space-y-2">
         <h1 className="text-2xl font-bold md:text-3xl">{t.heading}</h1>
-        <p className="text-xs text-(--color-text-muted)">
-          {t.counter(filtered.length, champions.length)}
-        </p>
+        <p className="text-xs text-(--muted)">{t.counter(filtered.length, champions.length)}</p>
       </header>
 
-      <section className="space-y-3 rounded-xl bg-white/5 p-4">
+      <section className="space-y-3 border-t border-(--rule) pt-4">
         <input
           type="text"
           placeholder={t.searchPlaceholder}
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          className="w-full rounded-lg border border-white/10 bg-black/20 px-3 py-2 text-sm focus:border-(--color-accent) focus:outline-none"
+          className="site-field text-sm"
         />
 
         <FilterRow
@@ -95,16 +93,16 @@ export default function ChampionsIndexClient({
       </section>
 
       {filtered.length === 0 ? (
-        <p className="py-8 text-center text-sm text-(--color-text-muted)">{t.empty}</p>
+        <p className="py-8 text-center text-sm text-(--muted)">{t.empty}</p>
       ) : (
         <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
           {filtered.map((c) => (
             <li key={c.id}>
               <Link
                 href={`/champions/${c.id}`}
-                className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/5 p-2 transition-colors hover:border-white/30"
+                className="flex items-center gap-3 border-b border-(--rule) py-2"
               >
-                <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full ring-1 ring-white/20">
+                <div className="champ-art h-12 w-12">
                   <Image
                     src={championPortrait(c.ddragonId)}
                     alt={championName(locale, c)}
@@ -116,7 +114,7 @@ export default function ChampionsIndexClient({
                 </div>
                 <div className="min-w-0 flex-1">
                   <p className="truncate text-sm font-semibold">{championName(locale, c)}</p>
-                  <p className="truncate text-xs text-(--color-text-muted)">
+                  <p className="truncate text-xs text-(--muted)">
                     {regionLabel(locale, c.region)} / {c.roles.join(", ")}
                   </p>
                 </div>
@@ -146,14 +144,12 @@ function FilterRow<T extends string>({
 }) {
   return (
     <div>
-      <p className="mb-1 text-xs text-(--color-text-muted)">{label}</p>
+      <p className="mb-1 text-xs text-(--muted)">{label}</p>
       <div className="flex flex-wrap gap-1">
         <button
           type="button"
           onClick={() => onSelect(null)}
-          className={`rounded-full border px-2 py-0.5 text-xs ${
-            current === null ? "border-(--color-accent) text-(--color-accent)" : "border-white/15"
-          }`}
+          className={`text-xs ${current === null ? "site-current" : "site-text-link"}`}
         >
           {allLabel}
         </button>
@@ -162,9 +158,7 @@ function FilterRow<T extends string>({
             key={o}
             type="button"
             onClick={() => onSelect(o)}
-            className={`rounded-full border px-2 py-0.5 text-xs ${
-              current === o ? "border-(--color-accent) text-(--color-accent)" : "border-white/15"
-            }`}
+            className={`text-xs ${current === o ? "site-current" : "site-text-link"}`}
           >
             {formatter ? formatter(o) : o}
           </button>
