@@ -88,6 +88,7 @@ const REGION_MAP = {
   Leona: "Targon",
   Lillia: "Ionia",
   Lissandra: "Freljord",
+  Locke: "Demacia",
   Lucian: "Demacia",
   Lulu: "BandleCity",
   Lux: "Demacia",
@@ -263,6 +264,7 @@ const ROLE_OVERRIDES = {
   Leona: ["Support"],
   Lillia: ["Jungle"],
   Lissandra: ["Mid"],
+  Locke: ["Mid"],
   Lucian: ["ADC", "Mid"],
   Lulu: ["Support"],
   Lux: ["Mid", "Support"],
@@ -974,7 +976,7 @@ function shortBlurb(blurb) {
 }
 
 // ---------------- Main ----------------
-const VERSION = "16.9.1";
+const VERSION = "16.24.1";
 
 // Internal locale code -> DDragon locale code.
 const DDRAGON_LOCALES = {
