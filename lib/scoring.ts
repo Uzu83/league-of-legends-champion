@@ -93,7 +93,7 @@ export function farthestMatch(type: DiagnosisType, answers: LikertAnswer[]): Mat
 
 /**
  * Euclidean distance between two champions in bipolar gameVec space.
- * gameVec is populated for all 172 champions (story vectors are sparse), so
+ * gameVec is populated for all 173 champions (story vectors are sparse), so
  * this gives a stable "plays similarly" metric for any pair.
  */
 export function championDistance(a: Champion, b: Champion): number {

@@ -666,7 +666,7 @@ const ja = {
   home: {
     heading1: "あなたとLOLキャラを繋ぐ、",
     heading2: "世界観の入り口診断",
-    lead: "性格 (ストーリー) と プレイ志向 (ゲーム性能) の2エントリー診断で、172体のチャンピオンから最もマッチする1体 + 上位5体を提示。",
+    lead: "性格 (ストーリー) と プレイ志向 (ゲーム性能) の2エントリー診断で、173体のチャンピオンから最もマッチする1体 + 上位5体を提示。",
     pickedBadge: "推し",
     shikkari: "しっかり診断",
     shikkariMeta: "20問・約6分",
@@ -684,7 +684,7 @@ const ja = {
     onlyStory: "ストーリーだけ",
     onlyGame: "ゲーム性能だけ",
     compareLink: "→ 両方診断済みなら比較ビュー",
-    championsLink: "→ 全172チャンピオン一覧",
+    championsLink: "→ 全173チャンピオン一覧",
     faqHeading: "よくある質問",
     faq: [
       {
@@ -769,7 +769,7 @@ const ja = {
     all: "すべて",
     empty: "該当するチャンピオンはいません",
     metaDescription:
-      "League of Legends 全172チャンピオンの一覧。ロール・リージョン・アーキタイプで絞り込み、各チャンピオンの性能8軸とストーリー特性を確認できます。",
+      "League of Legends 全173チャンピオンの一覧。ロール・リージョン・アーキタイプで絞り込み、各チャンピオンの性能8軸とストーリー特性を確認できます。",
     detail: {
       back: "← ホームに戻る",
       stats: "性能8軸",
@@ -831,7 +831,7 @@ const en = {
   home: {
     heading1: "Find the League of Legends",
     heading2: "champion that matches you",
-    lead: "Two entries — story and gameplay — pick the closest champion out of 172 with vector matching. 10 questions per entry.",
+    lead: "Two entries — story and gameplay — pick the closest champion out of 173 with vector matching. 10 questions per entry.",
     pickedBadge: "Pick",
     shikkari: "Full quiz",
     shikkariMeta: "20 questions · ~6 min",
@@ -849,7 +849,7 @@ const en = {
     onlyStory: "Story only",
     onlyGame: "Gameplay only",
     compareLink: "→ Compare view (after taking both)",
-    championsLink: "→ All 172 champions",
+    championsLink: "→ All 173 champions",
     faqHeading: "FAQ",
     faq: [
       {
@@ -935,7 +935,7 @@ const en = {
     all: "All",
     empty: "No champions match.",
     metaDescription:
-      "All 172 League of Legends champions. Filter by role, region, and archetype, and see each champion's 8-axis gameplay profile and story traits.",
+      "All 173 League of Legends champions. Filter by role, region, and archetype, and see each champion's 8-axis gameplay profile and story traits.",
     detail: {
       back: "← Back to home",
       stats: "8 gameplay axes",
@@ -951,7 +951,7 @@ const en = {
     description:
       "Find the League of Legends champion closest to your personality and playstyle. Two entry points: story (worldview) and gameplay (role/archetype).",
     ogDescription:
-      "Find your League of Legends character type. 10 questions × 2 entries, vector-matched against 172 champions.",
+      "Find your League of Legends character type. 10 questions × 2 entries, vector-matched against 173 champions.",
   },
   legal: {
     disclaimerSuffix:
@@ -999,7 +999,7 @@ const ko: Dict = {
   home: {
     heading1: "당신과 어울리는",
     heading2: "리그 오브 레전드 챔피언을 찾아보세요",
-    lead: "스토리와 게임 성능, 두 가지 입구로 진행하는 진단. 172명의 챔피언 중 벡터 매칭으로 가장 잘 맞는 1명 + 상위 5명을 제시합니다. 입구당 10문항.",
+    lead: "스토리와 게임 성능, 두 가지 입구로 진행하는 진단. 173명의 챔피언 중 벡터 매칭으로 가장 잘 맞는 1명 + 상위 5명을 제시합니다. 입구당 10문항.",
     pickedBadge: "최애",
     shikkari: "정밀 진단",
     shikkariMeta: "20문항 · 약 6분",
@@ -1017,7 +1017,7 @@ const ko: Dict = {
     onlyStory: "스토리만",
     onlyGame: "게임 성능만",
     compareLink: "→ 둘 다 진단했다면 비교 보기",
-    championsLink: "→ 전체 172 챔피언 목록",
+    championsLink: "→ 전체 173 챔피언 목록",
     faqHeading: "자주 묻는 질문",
     faq: [
       {
@@ -1102,7 +1102,7 @@ const ko: Dict = {
     all: "전체",
     empty: "해당하는 챔피언이 없습니다.",
     metaDescription:
-      "리그 오브 레전드 전체 172 챔피언 목록. 역할·지역·아키타입으로 필터링하고 각 챔피언의 8축 게임 성능 프로필과 스토리 특성을 확인하세요.",
+      "리그 오브 레전드 전체 173 챔피언 목록. 역할·지역·아키타입으로 필터링하고 각 챔피언의 8축 게임 성능 프로필과 스토리 특성을 확인하세요.",
     detail: {
       back: "← 홈으로",
       stats: "8개 성능 축",
@@ -1164,7 +1164,7 @@ const zh: Dict = {
   home: {
     heading1: "找到与你契合的",
     heading2: "英雄联盟英雄",
-    lead: "故事与玩法两个入口的测试。通过向量匹配，从 172 名英雄中给出最契合的 1 名 + 前 5 名。每个入口 10 道题。",
+    lead: "故事与玩法两个入口的测试。通过向量匹配，从 173 名英雄中给出最契合的 1 名 + 前 5 名。每个入口 10 道题。",
     pickedBadge: "本命",
     shikkari: "完整测试",
     shikkariMeta: "20 道题 · 约 6 分钟",
@@ -1181,7 +1181,7 @@ const zh: Dict = {
     onlyStory: "仅故事",
     onlyGame: "仅玩法",
     compareLink: "→ 两个都做完后查看对比",
-    championsLink: "→ 全部 172 名英雄",
+    championsLink: "→ 全部 173 名英雄",
     faqHeading: "常见问题",
     faq: [
       {
@@ -1265,7 +1265,7 @@ const zh: Dict = {
     all: "全部",
     empty: "没有匹配的英雄。",
     metaDescription:
-      "英雄联盟全部 172 名英雄。按定位、地区与类型筛选，查看每名英雄的 8 轴玩法档案与故事特征。",
+      "英雄联盟全部 173 名英雄。按定位、地区与类型筛选，查看每名英雄的 8 轴玩法档案与故事特征。",
     detail: {
       back: "← 返回首页",
       stats: "8 个玩法轴",
@@ -1280,7 +1280,7 @@ const zh: Dict = {
     title: "LoL 角色类型测试",
     description:
       "找到与你的性格和玩法最接近的英雄联盟英雄。两个入口：故事（世界观）和玩法（定位/类型）。",
-    ogDescription: "找到你的英雄联盟角色类型。10 道题 × 2 个入口，与 172 名英雄进行向量匹配。",
+    ogDescription: "找到你的英雄联盟角色类型。10 道题 × 2 个入口，与 173 名英雄进行向量匹配。",
   },
   legal: {
     disclaimerSuffix:
@@ -1326,7 +1326,7 @@ const es: Dict = {
   home: {
     heading1: "Encuentra el campeón de",
     heading2: "League of Legends que encaja contigo",
-    lead: "Dos entradas — historia y jugabilidad — eligen el campeón más cercano de entre 172 mediante emparejamiento vectorial. 10 preguntas por entrada.",
+    lead: "Dos entradas — historia y jugabilidad — eligen el campeón más cercano de entre 173 mediante emparejamiento vectorial. 10 preguntas por entrada.",
     pickedBadge: "Favorito",
     shikkari: "Test completo",
     shikkariMeta: "20 preguntas · ~6 min",
@@ -1344,7 +1344,7 @@ const es: Dict = {
     onlyStory: "Solo historia",
     onlyGame: "Solo jugabilidad",
     compareLink: "→ Vista de comparación (tras hacer ambas)",
-    championsLink: "→ Los 172 campeones",
+    championsLink: "→ Los 173 campeones",
     faqHeading: "Preguntas frecuentes",
     faq: [
       {
@@ -1437,7 +1437,7 @@ const es: Dict = {
     all: "Todos",
     empty: "Ningún campeón coincide.",
     metaDescription:
-      "Los 172 campeones de League of Legends. Filtra por rol, región y arquetipo, y consulta el perfil de jugabilidad de 8 ejes y los rasgos de historia de cada campeón.",
+      "Los 173 campeones de League of Legends. Filtra por rol, región y arquetipo, y consulta el perfil de jugabilidad de 8 ejes y los rasgos de historia de cada campeón.",
     detail: {
       back: "← Volver al inicio",
       stats: "8 ejes de jugabilidad",
@@ -1453,7 +1453,7 @@ const es: Dict = {
     description:
       "Descubre el campeón de League of Legends más cercano a tu personalidad y tu estilo de juego. Dos puntos de entrada: historia (cosmovisión) y jugabilidad (rol/arquetipo).",
     ogDescription:
-      "Descubre tu tipo de personaje de League of Legends. 10 preguntas × 2 entradas, emparejadas por vectores con 172 campeones.",
+      "Descubre tu tipo de personaje de League of Legends. 10 preguntas × 2 entradas, emparejadas por vectores con 173 campeones.",
   },
   legal: {
     disclaimerSuffix:
@@ -1499,7 +1499,7 @@ const fr: Dict = {
   home: {
     heading1: "Trouvez le champion de",
     heading2: "League of Legends qui vous correspond",
-    lead: "Deux entrées — histoire et gameplay — choisissent le champion le plus proche parmi 172 grâce à un appariement vectoriel. 10 questions par entrée.",
+    lead: "Deux entrées — histoire et gameplay — choisissent le champion le plus proche parmi 173 grâce à un appariement vectoriel. 10 questions par entrée.",
     pickedBadge: "Favori",
     shikkari: "Test complet",
     shikkariMeta: "20 questions · ~6 min",
@@ -1517,7 +1517,7 @@ const fr: Dict = {
     onlyStory: "Histoire seulement",
     onlyGame: "Gameplay seulement",
     compareLink: "→ Vue comparée (après les deux)",
-    championsLink: "→ Les 172 champions",
+    championsLink: "→ Les 173 champions",
     faqHeading: "FAQ",
     faq: [
       {
@@ -1612,7 +1612,7 @@ const fr: Dict = {
     all: "Tous",
     empty: "Aucun champion ne correspond.",
     metaDescription:
-      "Les 172 champions de League of Legends. Filtrez par rôle, région et archétype, et consultez le profil de gameplay à 8 axes et les traits d'histoire de chaque champion.",
+      "Les 173 champions de League of Legends. Filtrez par rôle, région et archétype, et consultez le profil de gameplay à 8 axes et les traits d'histoire de chaque champion.",
     detail: {
       back: "← Retour à l'accueil",
       stats: "8 axes de gameplay",
@@ -1628,7 +1628,7 @@ const fr: Dict = {
     description:
       "Trouvez le champion de League of Legends le plus proche de votre personnalité et de votre style de jeu. Deux points d'entrée : histoire (univers) et gameplay (rôle/archétype).",
     ogDescription:
-      "Trouvez votre type de personnage League of Legends. 10 questions × 2 entrées, appariées par vecteurs avec 172 champions.",
+      "Trouvez votre type de personnage League of Legends. 10 questions × 2 entrées, appariées par vecteurs avec 173 champions.",
   },
   legal: {
     disclaimerSuffix:
@@ -1674,7 +1674,7 @@ const de: Dict = {
   home: {
     heading1: "Finde den League-of-Legends-",
     heading2: "Champion, der zu dir passt",
-    lead: "Zwei Einstiege — Story und Gameplay — wählen per Vektor-Matching den passendsten Champion aus 172. 10 Fragen pro Einstieg.",
+    lead: "Zwei Einstiege — Story und Gameplay — wählen per Vektor-Matching den passendsten Champion aus 173. 10 Fragen pro Einstieg.",
     pickedBadge: "Liebling",
     shikkari: "Voller Test",
     shikkariMeta: "20 Fragen · ~6 Min.",
@@ -1692,7 +1692,7 @@ const de: Dict = {
     onlyStory: "Nur Story",
     onlyGame: "Nur Gameplay",
     compareLink: "→ Vergleichsansicht (nach beiden)",
-    championsLink: "→ Alle 172 Champions",
+    championsLink: "→ Alle 173 Champions",
     faqHeading: "FAQ",
     faq: [
       {
@@ -1779,7 +1779,7 @@ const de: Dict = {
     all: "Alle",
     empty: "Kein Champion passt.",
     metaDescription:
-      "Alle 172 League-of-Legends-Champions. Filtere nach Rolle, Region und Archetyp und sieh dir das 8-Achsen-Gameplay-Profil und die Story-Eigenschaften jedes Champions an.",
+      "Alle 173 League-of-Legends-Champions. Filtere nach Rolle, Region und Archetyp und sieh dir das 8-Achsen-Gameplay-Profil und die Story-Eigenschaften jedes Champions an.",
     detail: {
       back: "← Zurück zur Startseite",
       stats: "8 Gameplay-Achsen",
@@ -1795,7 +1795,7 @@ const de: Dict = {
     description:
       "Finde den League-of-Legends-Champion, der deiner Persönlichkeit und deinem Spielstil am nächsten kommt. Zwei Einstiegspunkte: Story (Weltbild) und Gameplay (Rolle/Archetyp).",
     ogDescription:
-      "Finde deinen League-of-Legends-Charaktertyp. 10 Fragen × 2 Einstiege, per Vektor abgeglichen mit 172 Champions.",
+      "Finde deinen League-of-Legends-Charaktertyp. 10 Fragen × 2 Einstiege, per Vektor abgeglichen mit 173 Champions.",
   },
   legal: {
     disclaimerSuffix:
@@ -1841,7 +1841,7 @@ const pt: Dict = {
   home: {
     heading1: "Encontre o campeão de",
     heading2: "League of Legends que combina com você",
-    lead: "Duas entradas — história e jogabilidade — escolhem o campeão mais próximo entre 172 por correspondência vetorial. 10 perguntas por entrada.",
+    lead: "Duas entradas — história e jogabilidade — escolhem o campeão mais próximo entre 173 por correspondência vetorial. 10 perguntas por entrada.",
     pickedBadge: "Favorito",
     shikkari: "Teste completo",
     shikkariMeta: "20 perguntas · ~6 min",
@@ -1859,7 +1859,7 @@ const pt: Dict = {
     onlyStory: "Só história",
     onlyGame: "Só jogabilidade",
     compareLink: "→ Visão de comparação (após fazer as duas)",
-    championsLink: "→ Todos os 172 campeões",
+    championsLink: "→ Todos os 173 campeões",
     faqHeading: "Perguntas frequentes",
     faq: [
       {
@@ -1952,7 +1952,7 @@ const pt: Dict = {
     all: "Todos",
     empty: "Nenhum campeão corresponde.",
     metaDescription:
-      "Todos os 172 campeões de League of Legends. Filtre por função, região e arquétipo e veja o perfil de jogabilidade de 8 eixos e os traços de história de cada campeão.",
+      "Todos os 173 campeões de League of Legends. Filtre por função, região e arquétipo e veja o perfil de jogabilidade de 8 eixos e os traços de história de cada campeão.",
     detail: {
       back: "← Voltar ao início",
       stats: "8 eixos de jogabilidade",
@@ -1968,7 +1968,7 @@ const pt: Dict = {
     description:
       "Descubra o campeão de League of Legends mais próximo da sua personalidade e do seu estilo de jogo. Dois pontos de entrada: história (visão de mundo) e jogabilidade (função/arquétipo).",
     ogDescription:
-      "Descubra seu tipo de personagem de League of Legends. 10 perguntas × 2 entradas, comparadas por vetores com 172 campeões.",
+      "Descubra seu tipo de personagem de League of Legends. 10 perguntas × 2 entradas, comparadas por vetores com 173 campeões.",
   },
   legal: {
     disclaimerSuffix:
@@ -2014,7 +2014,7 @@ const ru: Dict = {
   home: {
     heading1: "Найдите чемпиона League of Legends,",
     heading2: "который подходит именно вам",
-    lead: "Два входа — история и геймплей — выбирают ближайшего чемпиона из 172 с помощью векторного сопоставления. 10 вопросов на каждый вход.",
+    lead: "Два входа — история и геймплей — выбирают ближайшего чемпиона из 173 с помощью векторного сопоставления. 10 вопросов на каждый вход.",
     pickedBadge: "Любимчик",
     shikkari: "Полный тест",
     shikkariMeta: "20 вопросов · ~6 мин",
@@ -2032,7 +2032,7 @@ const ru: Dict = {
     onlyStory: "Только история",
     onlyGame: "Только геймплей",
     compareLink: "→ Сравнение (после прохождения обоих)",
-    championsLink: "→ Все 172 чемпиона",
+    championsLink: "→ Все 173 чемпиона",
     faqHeading: "Частые вопросы",
     faq: [
       {
@@ -2124,7 +2124,7 @@ const ru: Dict = {
     all: "Все",
     empty: "Ни один чемпион не подходит.",
     metaDescription:
-      "Все 172 чемпиона League of Legends. Фильтруйте по роли, региону и архетипу и смотрите профиль геймплея по 8 осям и черты истории каждого чемпиона.",
+      "Все 173 чемпиона League of Legends. Фильтруйте по роли, региону и архетипу и смотрите профиль геймплея по 8 осям и черты истории каждого чемпиона.",
     detail: {
       back: "← На главную",
       stats: "8 осей геймплея",
@@ -2140,7 +2140,7 @@ const ru: Dict = {
     description:
       "Найдите чемпиона League of Legends, наиболее близкого к вашему характеру и стилю игры. Два входа: история (мировоззрение) и геймплей (роль/архетип).",
     ogDescription:
-      "Узнайте свой тип персонажа League of Legends. 10 вопросов × 2 входа, векторное сопоставление со 172 чемпионами.",
+      "Узнайте свой тип персонажа League of Legends. 10 вопросов × 2 входа, векторное сопоставление со 173 чемпионами.",
   },
   legal: {
     disclaimerSuffix:

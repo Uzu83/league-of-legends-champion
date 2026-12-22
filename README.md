@@ -7,7 +7,7 @@
 > あなたとLOLキャラを繋ぐ、世界観の入り口診断。
 > Find the League of Legends champion that matches your personality and playstyle.
 
-性格・プレイ志向の質問10問×2エントリーで、172体のLeague of Legendsチャンピオンから最もマッチする1体 + 上位5体を提示するWeb診断サービス。**9言語対応** (日本語 / English / 한국어 / 中文 / Español / Français / Deutsch / Português / Русский)。
+性格・プレイ志向の質問10問×2エントリーで、173体のLeague of Legendsチャンピオンから最もマッチする1体 + 上位5体を提示するWeb診断サービス。**9言語対応** (日本語 / English / 한국어 / 中文 / Español / Français / Deutsch / Português / Русский)。
 
 **2エントリー設計**:
 - 🌍 **ストーリー入り口** — 性格・価値観・関係性志向 (15軸ベクトル)
@@ -31,7 +31,7 @@
 | Pkg | pnpm 10 (mise pinned) |
 | Deploy | Vercel (GitHub 連携) |
 | Analytics | `@vercel/analytics` + `@vercel/speed-insights` |
-| Champion data | DDragon `16.9.1` (9ロケール並行 fetch) |
+| Champion data | DDragon `16.24.1` (9ロケール並行 fetch) |
 | i18n | 自前辞書 (`lib/i18n.ts`) — 9ロケール、cookie優先 + Accept-Language fallback |
 
 サイリウムカラー診断 (penlightcolor) v2 のスタックを完全継承。
@@ -51,14 +51,14 @@ pnpm dev                # http://localhost:3000
 | Command | What |
 | ---- | ---- |
 | `pnpm dev` | 開発サーバ |
-| `pnpm build` | プロダクションビルド (172体SSG) |
+| `pnpm build` | プロダクションビルド (173体SSG) |
 | `pnpm start` | プロダクション起動 |
 | `pnpm test` | Vitest 1パス |
 | `pnpm test:watch` | Vitest watch |
 | `pnpm typecheck` | `tsc --noEmit` |
 | `pnpm check` | Biome lint+format チェック |
 | `pnpm fmt` | Biome format --write |
-| `node scripts/fetch-champions.mjs` | DDragon から全172体を `lib/champions.ts` に再生成 |
+| `node scripts/fetch-champions.mjs` | DDragon から全173体を `lib/champions.ts` に再生成 |
 
 ## アーキテクチャ
 
@@ -100,11 +100,11 @@ pnpm dev                # http://localhost:3000
 
 ### チャンピオンデータ
 
-172体すべて `lib/champions.ts` に静的に格納 (DDragon `16.9.1` の9ロケールを並行 fetch)。
+173体すべて `lib/champions.ts` に静的に格納 (DDragon `16.24.1` の9ロケールを並行 fetch)。
 
 - `name` / `nameJa` / `title` / `titleJa` は en_US / ja_JP、`blurb` は ja_JP、`blurbEn` は en_US、`loc` に ko/zh/es/fr/de/pt/ru の `{name?, title?, blurb}` (英語と同一の name/title は省略)。zh_CN は DDragon が name/title を逆順に持つので生成時に補正。
 - 30体は `scripts/fetch-champions.mjs` の `HAND_CRAFTED` で手書きスコア (region/roles/archetypes/storyVec/gameVec) を上書き
-- 残り142体は DDragon の `info` (attack/defense/magic/difficulty 1-10) + `tags` から自動推定 (要レビュー)
+- 残り143体は DDragon の `info` (attack/defense/magic/difficulty 1-10) + `tags` から自動推定 (要レビュー)
 - パッチ更新時は `node scripts/fetch-champions.mjs` で再生成 (HAND_CRAFTED は保持される)
 
 ### `next/og` 注意
@@ -118,7 +118,7 @@ pnpm dev                # http://localhost:3000
 | `/` | Static | 2エントリー選択ホーム |
 | `/q/[type]` | SSG | story / game の質問フロー |
 | `/result/[hash]` | Dynamic | 診断結果 + Persona + 反対型 |
-| `/champions` | Dynamic (Client) | 全172体一覧 + 検索 (`?q=`) / フィルタ。BreadcrumbList JSON-LD |
+| `/champions` | Dynamic (Client) | 全173体一覧 + 検索 (`?q=`) / フィルタ。BreadcrumbList JSON-LD |
 | `/champions/[id]` | Dynamic | チャンピオン詳細 (8軸双極バー) + 類似/同リージョン導線 + シェア + BreadcrumbList JSON-LD |
 | `/compare` | Static (Client) | クロスエントリー比較ビュー |
 | `/api/og` | Edge | 動的OGP画像 (`?hash=` 結果カード / `?champion=` チャンピオンカード, `&lang=`) |
@@ -221,7 +221,7 @@ Riot公式 [Legal Jibber Jabber](https://www.riotgames.com/ja/legal) に基づ�
 
 残り (近い順):
 
-1. 142体の自動推定値の手作業レビュー
+1. 143体の自動推定値の手作業レビュー
 2. GSC サイトマップ再送信 (削除→再追加で強制再フェッチ)
 3. 本番での実機確認 (OGP 各言語 / Speed Insights / Analytics ファネル / Lighthouse モバイル ≥ 90)
 4. Playwright e2e

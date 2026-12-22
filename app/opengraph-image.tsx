@@ -64,7 +64,7 @@ export default async function OpengraphImage() {
         </div>
       </div>
       <div style={{ display: "flex", fontSize: 24, color: "#595959" }}>
-        172 champions · ja / en / ko / zh / es / fr / de / pt / ru
+        173 champions · ja / en / ko / zh / es / fr / de / pt / ru
       </div>
     </div>,
     size,
