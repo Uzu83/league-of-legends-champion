@@ -5032,7 +5032,13 @@ export const CHAMPIONS: Champion[] = [
     ddragonId: "Locke",
     roles: ["Mid"],
     archetypes: ["Assassin", "Mage"],
-    storyVec: s({}),
+    storyVec: s({
+      knowledge: 0.8,
+      protection: 0.7,
+      justice: 0.6,
+      solo: 0.6,
+      honor: 0.5,
+    }),
     gameVec: g({
       range: 0.75,
       skillBased: 0.8,
