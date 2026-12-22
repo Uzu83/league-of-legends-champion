@@ -877,6 +877,11 @@ const HAND_CRAFTED = {
 
     blurb: "バンドル偵察軍の小さな英雄。猛毒のダーツで森を守る。",
   },
+  Locke: {
+    // Official lore: occult knowledge and forbidden rites, protects Brookhollow and
+    // his friend Vayne, exposes the darkness in souls, works alone, honors bargains.
+    storyVec: { knowledge: 0.8, protection: 0.7, justice: 0.6, solo: 0.6, honor: 0.5 },
+  },
 };
 
 // ---------------- Auto-derive helpers ----------------

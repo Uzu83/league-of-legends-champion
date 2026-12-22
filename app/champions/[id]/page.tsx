@@ -191,17 +191,19 @@ export default async function ChampionPage({ params }: { params: Promise<{ id: s
         </ul>
       </section>
 
-      <section>
-        <h2 className="mb-2 text-sm font-semibold">{t.detail.story}</h2>
-        <ul className="grid gap-1 text-sm sm:grid-cols-2">
-          {topStoryDims.map(([dim, v]) => (
-            <li key={dim} className="flex items-center justify-between gap-2">
-              <span>{storyDimLabel(locale, dim)}</span>
-              <span className="text-xs text-(--muted)">{(v * 100).toFixed(0)}</span>
-            </li>
-          ))}
-        </ul>
-      </section>
+      {topStoryDims.length > 0 && (
+        <section>
+          <h2 className="mb-2 text-sm font-semibold">{t.detail.story}</h2>
+          <ul className="grid gap-1 text-sm sm:grid-cols-2">
+            {topStoryDims.map(([dim, v]) => (
+              <li key={dim} className="flex items-center justify-between gap-2">
+                <span>{storyDimLabel(locale, dim)}</span>
+                <span className="text-xs text-(--muted)">{(v * 100).toFixed(0)}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <section>
         <h2 className="mb-2 text-sm font-semibold">{t.detail.similar}</h2>
